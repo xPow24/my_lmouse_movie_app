@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Ticket</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px; }
+        input { display: block; margin-bottom: 10px; padding: 8px; width: 100%; }
+        button { background: #007bff; color: white; padding: 10px; border: none; cursor: pointer; width: 100%; }
+    </style>
+</head>
+<body>
+    <h1>Book: {{ movie['title'] }}</h1>
+    <p>Price per ticket: ${{ movie['price'] }}</p>
+    
+    <form method="post">
+        <label>Number of Seats</label>
+        <input type="number" name="seats" min="1" max="10" value="1" required>
+        
+        <button type="submit">Confirm Booking</button>
+    </form>
+    <br>
+    <a href="/">Back to Movies</a>
+</body>
+</html>

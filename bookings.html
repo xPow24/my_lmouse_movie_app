@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Bookings</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: auto; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a>
+    </nav>
+    <h1>Current Bookings</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Movie</th>
+            <th>Time</th>
+            <th>Seats</th>
+        </tr>
+        {% for booking in bookings %}
+        <tr>
+            <td>{{ booking['id'] }}</td>
+            <td>{{ booking['title'] }}</td>
+            <td>{{ booking['showtime'] }}</td>
+            <td>{{ booking['seats'] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
